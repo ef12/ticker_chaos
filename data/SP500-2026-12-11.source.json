@@ -1,0 +1,14 @@
+{
+  "symbol": "^GSPC",
+  "display_name": "S&P 500 Index",
+  "currency": "USD",
+  "provider": "Yahoo Finance",
+  "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=10y&interval=1d&events=div%2Csplits",
+  "fetched_utc": "2026-12-11T15:42:17.432674+00:00",
+  "first_observation": "2016-12-12",
+  "last_observation": "2026-12-10",
+  "observations": 2513,
+  "price_field": "Adj Close",
+  "completion_rule": "Exclude bars dated on or after the fetch UTC date.",
+  "sha256": "33ea7cf5120ca4b87a3e0507dc570eb5e8c6de6a463c5b3f17db85afe8c2f4e5"
+}

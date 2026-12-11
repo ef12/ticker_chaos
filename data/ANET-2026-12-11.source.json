@@ -1,0 +1,12 @@
+{
+  "symbol": "ANET",
+  "currency": "USD",
+  "provider": "Yahoo Finance",
+  "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ANET?range=10y&interval=1d&events=div%2Csplits",
+  "fetched_utc": "2026-12-11T15:39:01.525318+00:00",
+  "first_observation": "2016-12-12",
+  "last_observation": "2026-12-10",
+  "observations": 2513,
+  "completion_rule": "Exclude bars dated on or after the fetch UTC date.",
+  "sha256": "b297b30cf24f6ea2525ed04c2802cd4cc43def7df646178b90a24c92241d3d65"
+}

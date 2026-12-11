@@ -1,0 +1,12 @@
+{
+  "symbol": "NVDA",
+  "currency": "USD",
+  "provider": "Yahoo Finance",
+  "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=10y&interval=1d&events=div%2Csplits",
+  "fetched_utc": "2026-12-11T15:31:49.034331+00:00",
+  "first_observation": "2016-12-12",
+  "last_observation": "2026-12-10",
+  "observations": 2513,
+  "completion_rule": "Exclude bars dated on or after the fetch UTC date.",
+  "sha256": "1fb1135e6e0ea00a1c17a0e0ec48e19bb016141d16c0eb2992e6bbe4e558f67b"
+}

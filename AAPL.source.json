@@ -1,0 +1,13 @@
+{
+  "symbol": "AAPL",
+  "currency": "USD",
+  "provider": "Yahoo Finance",
+  "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=10y&interval=1d&events=div%2Csplits",
+  "fetched_utc": "2026-12-09T10:34:50.566949+00:00",
+  "first_observation": "2016-12-09",
+  "last_observation": "2026-12-08",
+  "observations": 2512,
+  "price_field": "indicators.adjclose[0].adjclose",
+  "completion_rule": "Excluded every observation dated on or after the fetch UTC date.",
+  "sha256": "b31ba14779a0a2bf5a1cd8513843ac7be483176ca0eed807aa80bdb76806fa78"
+}
